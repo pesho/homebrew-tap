@@ -1,8 +1,9 @@
 class Dctether < Formula
   desc "Forward SSH agent, X11 and BROWSER into devcontainer exec sessions"
   homepage "https://github.com/pesho/dctether"
-  version "0.1.0"
   license "MIT"
+
+  depends_on "devcontainer"
 
   on_macos do
     on_arm do
@@ -24,8 +25,6 @@ class Dctether < Formula
       sha256 "ef553a8f438c3b0867711dd102afd7df8033132f7d305331a08fd708c2262616"
     end
   end
-
-  depends_on "devcontainer"
 
   def install
     bin.install "bin/dctether"

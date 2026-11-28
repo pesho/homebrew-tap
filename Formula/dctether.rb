@@ -7,22 +7,22 @@ class Dctether < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pesho/dctether/releases/download/v0.4.1/dctether-0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5c56a88807095dd7fb7b124b265a0b4aa0296817dcb7a0c0346bb2a44b6bc185"
+      url "https://github.com/pesho/dctether/releases/download/v0.5.0/dctether-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b95109f6a607c873687ddd78c05786a216ae9b4cfb17812269e20a76a646645b"
     end
     on_intel do
-      url "https://github.com/pesho/dctether/releases/download/v0.4.1/dctether-0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "b54694e2655d00372e28bf3e5c6f95e46f07e4ed587bd350add7efad9b5ae8e8"
+      url "https://github.com/pesho/dctether/releases/download/v0.5.0/dctether-0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e79d61e9933ff2d2180b37d0580dc1682bef2af9a87f0aec5e3b2a1fbf20a6c5"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/pesho/dctether/releases/download/v0.4.1/dctether-0.4.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bbc68c5c43275a44db6f36c494203cb2c571f991f9d3acf0de0d1331ee8d99dc"
+      url "https://github.com/pesho/dctether/releases/download/v0.5.0/dctether-0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b8509a46ee6a20c7a809f62bc5840db7872d845f95d35847588a237325db8724"
     end
     on_intel do
-      url "https://github.com/pesho/dctether/releases/download/v0.4.1/dctether-0.4.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "44c3b32601a2de51ad69b446b725177e7b32dcf58ab75df750a646a9cabd6559"
+      url "https://github.com/pesho/dctether/releases/download/v0.5.0/dctether-0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "791bbeffe4e98049e090484abdfeb09573e2957d7fccfd8afb240e960149092d"
     end
   end
 
